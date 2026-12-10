@@ -1,0 +1,52 @@
+{
+    "version":  "2026-12-10-114703",
+    "items":  [
+                  {
+                      "id":  "00_publicado_github",
+                      "type":  "image",
+                      "url":  "midia/61e035cfb54aeac5.jpg",
+                      "size":  40540,
+                      "sha256":  "61e035cfb54aeac5dda017248572ca974d80c71df137b611643432e48069c1f2",
+                      "duration":  8
+                  },
+                  {
+                      "id":  "01_flyer1",
+                      "type":  "image",
+                      "url":  "midia/f56c6eafff29a1c4.jpg",
+                      "size":  37912,
+                      "sha256":  "f56c6eafff29a1c4f9c3a4c4e278848230d56f7fa51fe1942507065563ad251f",
+                      "duration":  10
+                  },
+                  {
+                      "id":  "02_flyer2",
+                      "type":  "image",
+                      "url":  "midia/1b760342e380fdda.jpg",
+                      "size":  40575,
+                      "sha256":  "1b760342e380fddadb9822ac22a3253a43952a80cac13a355d42e09cf40e11d2",
+                      "duration":  8
+                  },
+                  {
+                      "id":  "03_video_teste",
+                      "type":  "video",
+                      "url":  "midia/3bce08369c43d7a6.mp4",
+                      "size":  326722,
+                      "sha256":  "3bce08369c43d7a67b7bcff2f5635c574b3e43b61665abf9c4da5cbd4df60a23"
+                  },
+                  {
+                      "id":  "04_flyer3",
+                      "type":  "image",
+                      "url":  "midia/b14511cf50eeecb1.jpg",
+                      "size":  39618,
+                      "sha256":  "b14511cf50eeecb175791e0fdb4dcd372ee688a9070b50758c82834e8502aff8",
+                      "duration":  10
+                  },
+                  {
+                      "id":  "05_flyer6",
+                      "type":  "image",
+                      "url":  "midia/3545c56c9e78f9b2.jpg",
+                      "size":  39680,
+                      "sha256":  "3545c56c9e78f9b23db4d042b16aae8be557aed1e80b06a699249d3b657878fb",
+                      "duration":  10
+                  }
+              ]
+}
